@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eNI â€” Neural Interface Adapter
+eNI — Neural Interface Adapter
 
 ## First steps
 

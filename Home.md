@@ -1,6 +1,6 @@
 # eNI
 
-eNI â€” Neural Interface Adapter
+eNI — Neural Interface Adapter
 
 This wiki is a maintained navigation layer for [embeddedos-org/eNI](https://github.com/embeddedos-org/eNI). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

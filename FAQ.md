@@ -2,7 +2,7 @@
 
 ## What is `eNI`?
 
-eNI â€” Neural Interface Adapter
+eNI — Neural Interface Adapter
 
 ## Which branch does this wiki describe?
 
